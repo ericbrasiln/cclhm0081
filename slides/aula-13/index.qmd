@@ -3,6 +3,7 @@ title: "Aula 13: Revolução Mexicana de 1910"
 date: "2026-12-03"
 date-format: full
 lang: pt-br
+title-slide: false
 format:
   revealjs:
     theme: [default, ../custom.scss]
@@ -17,6 +18,14 @@ author:
   - name: Eric Brasil
     orcid: 0000-0001-5067-8475
 toc: false
+---
+
+## Revolução Mexicana de 1910 {.center}
+
+**Eric Brasil**<br>
+**3 de dezembro de 2026**<br>
+**UNILAB**
+
 ---
 
 ## {.center}
@@ -49,7 +58,7 @@ toc: false
 
 ## Porfirio Díaz {.center}
 
-![Porfirio Díaz, 1911. [Fonte](https://www.britannica.com/biography/Porfirio-Diaz)](https://cdn.britannica.com/18/145218-050-1FEE64B2/Pres-Mexican-uniform-Porfirio-Diaz-1911.jpg){width=45%}
+![Porfirio Díaz, 1911. [Fonte](https://www.britannica.com/biography/Porfirio-Diaz)](assets/porfirio_diaz_1911.jpg){width=45%}
 
 ---
 
@@ -67,13 +76,13 @@ toc: false
 
 ## Francisco Madero {.center}
 
-![Francisco I. Madero. [Fonte](https://commons.wikimedia.org/wiki/File:Francisco_I_Madero.jpg)](https://upload.wikimedia.org/wikipedia/commons/f/f4/Francisco_I_Madero.jpg){width=45%}
+![Francisco I. Madero. [Fonte](https://commons.wikimedia.org/wiki/File:Francisco_I_Madero.jpg)](assets/francisco_madero.jpg){width=45%}
 
 ---
 
 ## Giras de Madero (1909–1910) {.center}
 
-![Rotas das giras de Madero pelo México. [Fonte](https://commons.wikimedia.org/wiki/File:Giras_de_Madero.svg)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Giras_de_Madero.svg/1280px-Giras_de_Madero.svg.png){width=70%}
+![Rotas das giras de Madero pelo México. [Fonte](https://commons.wikimedia.org/wiki/File:Giras_de_Madero.svg)](assets/giras_madero.png){width=70%}
 
 ---
 
@@ -90,7 +99,7 @@ toc: false
 
 ## Insurgência maderista {.center}
 
-![Principais batalhas da fase maderista. [Fonte](https://commons.wikimedia.org/wiki/File:Batallas_durante_la_revoluci%C3%B3n_maderista.svg)](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Batallas_durante_la_revoluci%C3%B3n_maderista.svg/1280px-Batallas_durante_la_revoluci%C3%B3n_maderista.svg.png){width=75%}
+![Principais batalhas da fase maderista. [Fonte](https://commons.wikimedia.org/wiki/File:Batallas_durante_la_revoluci%C3%B3n_maderista.svg)](assets/batalhas_maderistas.png){width=75%}
 
 ---
 
@@ -124,19 +133,19 @@ toc: false
 
 ## Emiliano Zapata {.center}
 
-![Emiliano Zapata e Eufemio Zapata. [Fonte](https://commons.wikimedia.org/wiki/File:Euphemio_y_Emiliano_Zapata.jpg)](https://upload.wikimedia.org/wikipedia/commons/0/06/Euphemio_y_Emiliano_Zapata.jpg){width=70%}
+![Emiliano Zapata e Eufemio Zapata. [Fonte](https://commons.wikimedia.org/wiki/File:Euphemio_y_Emiliano_Zapata.jpg)](assets/zapata_eufemio.jpg){width=70%}
 
 ---
 
 ## Zapata em Cuernavaca {.center}
 
-![Emiliano Zapata na cidade de Cuernavaca. [Fonte](https://commons.wikimedia.org/wiki/File:Emiliano_Zapata_en_la_ciudad_de_Cuernavaca.jpg)](https://upload.wikimedia.org/wikipedia/commons/4/46/Emiliano_Zapata_en_la_ciudad_de_Cuernavaca.jpg){width=80%}
+![Emiliano Zapata na cidade de Cuernavaca. [Fonte](https://commons.wikimedia.org/wiki/File:Emiliano_Zapata_en_la_ciudad_de_Cuernavaca.jpg)](assets/zapata_cuernavaca.jpg){width=80%}
 
 ---
 
 ## O que queriam os camponeses do Centro-Sul? {.center}
 
-![Morelos, estado natal de Zapata. [Fonte](https://commons.wikimedia.org/wiki/File:Morelos_in_Mexico_(location_map_scheme).svg)](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Morelos_in_Mexico_%28location_map_scheme%29.svg/1280px-Morelos_in_Mexico_%28location_map_scheme%29.svg.png){width=55%}
+![Morelos, estado natal de Zapata. [Fonte](https://commons.wikimedia.org/wiki/File:Morelos_in_Mexico_(location_map_scheme).svg)](assets/mapa_morelos.png){width=55%}
 
 ---
 
@@ -197,7 +206,7 @@ toc: false
 
 ## Pancho Villa e a Divisão do Norte {.center}
 
-![Villa e suas tropas. [Fonte](https://commons.wikimedia.org/wiki/File:Villa_toma.jpg)](https://upload.wikimedia.org/wikipedia/commons/d/d0/Villa_toma.jpg){width=70%}
+![Villa e suas tropas. [Fonte](https://commons.wikimedia.org/wiki/File:Villa_toma.jpg)](assets/villa_tropas.jpg){width=70%}
 
 ---
 
@@ -214,7 +223,7 @@ toc: false
 
 ## Francisco Villa {.center}
 
-![Fotografia de Mutual Film Corporation, 1914. [Fonte](https://commons.wikimedia.org/wiki/File:Francisco_Villa.gif)](https://upload.wikimedia.org/wikipedia/commons/1/11/Francisco_Villa.gif){width=60%}
+![Fotografia de Mutual Film Corporation, 1914. [Fonte](https://commons.wikimedia.org/wiki/File:Francisco_Villa.gif)](assets/francisco_villa.gif){width=60%}
 
 ---
 
@@ -252,9 +261,9 @@ toc: false
 
 ---
 
-## {.center}
+## Villa e Zapata na Cidade do México {.center}
 
-![Villa e Zapata na Cidade do México, dezembro de 1914. [Fonte](https://commons.wikimedia.org/wiki/File:Villa_y_zapata.jpg)](https://upload.wikimedia.org/wikipedia/commons/5/57/Villa_y_zapata.jpg){width=70%}
+![Villa e Zapata na Cidade do México, dezembro de 1914. [Fonte](https://commons.wikimedia.org/wiki/File:Villa_y_zapata.jpg)](assets/villa_zapata.jpg){width=70%}
 
 ---
 

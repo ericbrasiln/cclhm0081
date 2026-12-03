@@ -9,14 +9,24 @@ status: "em revisão"
 qmd: "index.qmd"
 html: "index.html"
 fonte_legada: "slides/aula-12/index.qmd no branch 2026_1"
-ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bibliografia da aula"
+ponto_de_corte: "Conversão integral da apresentação legada, com capa estrutural; último slide: Bibliografia da aula"
 ---
 
 # Conteúdo da Aula 13
 
-> **Fonte editorial da montagem.** Conteúdo preservado da apresentação legada da Aula 12 (2026.1), com atualização de aula, data e QR code para o semestre 2026.2. Nenhum conteúdo histórico foi acrescentado nesta etapa.
+> **Fonte editorial da montagem.** Conteúdo preservado da apresentação legada da Aula 12 (2026.1), com atualização de aula, data, capa estrutural, QR code e ativos locais para o semestre 2026.2. Nenhum conteúdo histórico foi acrescentado nesta etapa.
 
-## Slide 1 — Acesse a apresentação
+## Slide 1 — Revolução Mexicana de 1910
+
+## Revolução Mexicana de 1910 {.center}
+
+**Eric Brasil**<br>
+**3 de dezembro de 2026**<br>
+**UNILAB**
+
+---
+
+## Slide 2 — Acesse a apresentação
 
 ## {.center}
 
@@ -24,7 +34,7 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 2 — Revolução Mexicana (1910–1917)
+## Slide 3 — Revolução Mexicana (1910–1917)
 
 ## Revolução Mexicana (1910–1917) {.center}
 
@@ -34,13 +44,13 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 3 — O Porfiriato (1876–1910)
+## Slide 4 — O Porfiriato (1876–1910)
 
 # O Porfiriato (1876–1910) {.center}
 
 ---
 
-## Slide 4 — Porfiriato: progresso e violência
+## Slide 5 — Porfiriato: progresso e violência
 
 ## Porfiriato: progresso e violência {.center}
 
@@ -52,21 +62,21 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 5 — Porfirio Díaz
+## Slide 6 — Porfirio Díaz
 
 ## Porfirio Díaz {.center}
 
-![Porfirio Díaz, 1911. [Fonte](https://www.britannica.com/biography/Porfirio-Diaz)](https://cdn.britannica.com/18/145218-050-1FEE64B2/Pres-Mexican-uniform-Porfirio-Diaz-1911.jpg){width=45%}
+![Porfirio Díaz, 1911. [Fonte](https://www.britannica.com/biography/Porfirio-Diaz)](assets/porfirio_diaz_1911.jpg){width=45%}
 
 ---
 
-## Slide 6 — A oposição se organiza
+## Slide 7 — A oposição se organiza
 
 # A oposição se organiza {.center}
 
 ---
 
-## Slide 7 — 1908: a oposição ganha força nacional
+## Slide 8 — 1908: a oposição ganha força nacional
 
 ## 1908: a oposição ganha força nacional {.center}
 
@@ -76,23 +86,23 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 8 — Francisco Madero
+## Slide 9 — Francisco Madero
 
 ## Francisco Madero {.center}
 
-![Francisco I. Madero. [Fonte](https://commons.wikimedia.org/wiki/File:Francisco_I_Madero.jpg)](https://upload.wikimedia.org/wikipedia/commons/f/f4/Francisco_I_Madero.jpg){width=45%}
+![Francisco I. Madero. [Fonte](https://commons.wikimedia.org/wiki/File:Francisco_I_Madero.jpg)](assets/francisco_madero.jpg){width=45%}
 
 ---
 
-## Slide 9 — Giras de Madero (1909–1910)
+## Slide 10 — Giras de Madero (1909–1910)
 
 ## Giras de Madero (1909–1910) {.center}
 
-![Rotas das giras de Madero pelo México. [Fonte](https://commons.wikimedia.org/wiki/File:Giras_de_Madero.svg)](https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Giras_de_Madero.svg/1280px-Giras_de_Madero.svg.png){width=70%}
+![Rotas das giras de Madero pelo México. [Fonte](https://commons.wikimedia.org/wiki/File:Giras_de_Madero.svg)](assets/giras_madero.png){width=70%}
 
 ---
 
-## Slide 10 — Plano de San Luis de Potosí
+## Slide 11 — Plano de San Luis de Potosí
 
 ## Plano de San Luis de Potosí {.center}
 
@@ -105,21 +115,21 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 11 — Insurgência maderista
+## Slide 12 — Insurgência maderista
 
 ## Insurgência maderista {.center}
 
-![Principais batalhas da fase maderista. [Fonte](https://commons.wikimedia.org/wiki/File:Batallas_durante_la_revoluci%C3%B3n_maderista.svg)](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Batallas_durante_la_revoluci%C3%B3n_maderista.svg/1280px-Batallas_durante_la_revoluci%C3%B3n_maderista.svg.png){width=75%}
+![Principais batalhas da fase maderista. [Fonte](https://commons.wikimedia.org/wiki/File:Batallas_durante_la_revoluci%C3%B3n_maderista.svg)](assets/batalhas_maderistas.png){width=75%}
 
 ---
 
-## Slide 12 — Madero no poder e a revolução camponesa
+## Slide 13 — Madero no poder e a revolução camponesa
 
 # Madero no poder e a revolução camponesa {.center}
 
 ---
 
-## Slide 13 — Madero no poder: a revolução interrompida?
+## Slide 14 — Madero no poder: a revolução interrompida?
 
 ## Madero no poder: a revolução interrompida? {.center}
 
@@ -130,7 +140,7 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 14 — A revolução ainda está no começo
+## Slide 15 — A revolução ainda está no começo
 
 ## A revolução ainda está no começo {.center}
 
@@ -139,7 +149,7 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 15 — Plan de Ayala (novembro de 1911)
+## Slide 16 — Plan de Ayala (novembro de 1911)
 
 ## Plan de Ayala (novembro de 1911) {.center}
 
@@ -149,31 +159,31 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 16 — Emiliano Zapata
+## Slide 17 — Emiliano Zapata
 
 ## Emiliano Zapata {.center}
 
-![Emiliano Zapata e Eufemio Zapata. [Fonte](https://commons.wikimedia.org/wiki/File:Euphemio_y_Emiliano_Zapata.jpg)](https://upload.wikimedia.org/wikipedia/commons/0/06/Euphemio_y_Emiliano_Zapata.jpg){width=70%}
+![Emiliano Zapata e Eufemio Zapata. [Fonte](https://commons.wikimedia.org/wiki/File:Euphemio_y_Emiliano_Zapata.jpg)](assets/zapata_eufemio.jpg){width=70%}
 
 ---
 
-## Slide 17 — Zapata em Cuernavaca
+## Slide 18 — Zapata em Cuernavaca
 
 ## Zapata em Cuernavaca {.center}
 
-![Emiliano Zapata na cidade de Cuernavaca. [Fonte](https://commons.wikimedia.org/wiki/File:Emiliano_Zapata_en_la_ciudad_de_Cuernavaca.jpg)](https://upload.wikimedia.org/wikipedia/commons/4/46/Emiliano_Zapata_en_la_ciudad_de_Cuernavaca.jpg){width=80%}
+![Emiliano Zapata na cidade de Cuernavaca. [Fonte](https://commons.wikimedia.org/wiki/File:Emiliano_Zapata_en_la_ciudad_de_Cuernavaca.jpg)](assets/zapata_cuernavaca.jpg){width=80%}
 
 ---
 
-## Slide 18 — O que queriam os camponeses do Centro-Sul?
+## Slide 19 — O que queriam os camponeses do Centro-Sul?
 
 ## O que queriam os camponeses do Centro-Sul? {.center}
 
-![Morelos, estado natal de Zapata. [Fonte](https://commons.wikimedia.org/wiki/File:Morelos_in_Mexico_(location_map_scheme).svg)](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Morelos_in_Mexico_%28location_map_scheme%29.svg/1280px-Morelos_in_Mexico_%28location_map_scheme%29.svg.png){width=55%}
+![Morelos, estado natal de Zapata. [Fonte](https://commons.wikimedia.org/wiki/File:Morelos_in_Mexico_(location_map_scheme).svg)](assets/mapa_morelos.png){width=55%}
 
 ---
 
-## Slide 19 — Projeto revolucionário camponês
+## Slide 20 — Projeto revolucionário camponês
 
 ## Projeto revolucionário camponês {.center}
 
@@ -183,7 +193,7 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 20 — Exército Libertador do Sul
+## Slide 21 — Exército Libertador do Sul
 
 ## Exército Libertador do Sul {.center}
 
@@ -196,13 +206,13 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 21 — Golpe e contra-revolução (1913)
+## Slide 22 — Golpe e contra-revolução (1913)
 
 # Golpe e contra-revolução (1913) {.center}
 
 ---
 
-## Slide 22 — Huerta: golpe e ditadura
+## Slide 23 — Huerta: golpe e ditadura
 
 ## Huerta: golpe e ditadura {.center}
 
@@ -214,7 +224,7 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 23 — Huerta: golpe e ditadura
+## Slide 24 — Huerta: golpe e ditadura
 
 ## Huerta: golpe e ditadura {.center}
 
@@ -226,13 +236,13 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 24 — Pancho Villa e a Divisão do Norte
+## Slide 25 — Pancho Villa e a Divisão do Norte
 
 # Pancho Villa e a Divisão do Norte {.center}
 
 ---
 
-## Slide 25 — O Norte: ferrovias, minas e latifúndios
+## Slide 26 — O Norte: ferrovias, minas e latifúndios
 
 ## O Norte: ferrovias, minas e latifúndios {.center}
 
@@ -242,15 +252,15 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 26 — Pancho Villa e a Divisão do Norte
+## Slide 27 — Pancho Villa e a Divisão do Norte
 
 ## Pancho Villa e a Divisão do Norte {.center}
 
-![Villa e suas tropas. [Fonte](https://commons.wikimedia.org/wiki/File:Villa_toma.jpg)](https://upload.wikimedia.org/wikipedia/commons/d/d0/Villa_toma.jpg){width=70%}
+![Villa e suas tropas. [Fonte](https://commons.wikimedia.org/wiki/File:Villa_toma.jpg)](assets/villa_tropas.jpg){width=70%}
 
 ---
 
-## Slide 27 — Quem formava o exército de Villa?
+## Slide 28 — Quem formava o exército de Villa?
 
 ## Quem formava o exército de Villa? {.center}
 
@@ -263,21 +273,21 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 28 — Francisco Villa
+## Slide 29 — Francisco Villa
 
 ## Francisco Villa {.center}
 
-![Fotografia de Mutual Film Corporation, 1914. [Fonte](https://commons.wikimedia.org/wiki/File:Francisco_Villa.gif)](https://upload.wikimedia.org/wikipedia/commons/1/11/Francisco_Villa.gif){width=60%}
+![Fotografia de Mutual Film Corporation, 1914. [Fonte](https://commons.wikimedia.org/wiki/File:Francisco_Villa.gif)](assets/francisco_villa.gif){width=60%}
 
 ---
 
-## Slide 29 — Carranza e a causa constitucionalista
+## Slide 30 — Carranza e a causa constitucionalista
 
 # Carranza e a causa constitucionalista {.center}
 
 ---
 
-## Slide 30 — Carranza e Obregón
+## Slide 31 — Carranza e Obregón
 
 ## Carranza e Obregón {.center}
 
@@ -290,7 +300,7 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 31 — Convenção de Águas Calientes (1914)
+## Slide 32 — Convenção de Águas Calientes (1914)
 
 ## Convenção de Águas Calientes (1914) {.center}
 
@@ -300,13 +310,13 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 32 — Forças agrárias unidas pela Revolução (1914)
+## Slide 33 — Forças agrárias unidas pela Revolução (1914)
 
 # Forças agrárias unidas pela Revolução (1914) {.center}
 
 ---
 
-## Slide 33 — Zapata e Villa na Cidade do México
+## Slide 34 — Zapata e Villa na Cidade do México
 
 ## Zapata e Villa na Cidade do México {.center}
 
@@ -315,15 +325,15 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 34 — {.center}
+## Slide 35 — Villa e Zapata na Cidade do México
 
-## {.center}
+## Villa e Zapata na Cidade do México {.center}
 
-![Villa e Zapata na Cidade do México, dezembro de 1914. [Fonte](https://commons.wikimedia.org/wiki/File:Villa_y_zapata.jpg)](https://upload.wikimedia.org/wikipedia/commons/5/57/Villa_y_zapata.jpg){width=70%}
+![Villa e Zapata na Cidade do México, dezembro de 1914. [Fonte](https://commons.wikimedia.org/wiki/File:Villa_y_zapata.jpg)](assets/villa_zapata.jpg){width=70%}
 
 ---
 
-## Slide 35 — A aliança que não se consolidou
+## Slide 36 — A aliança que não se consolidou
 
 ## A aliança que não se consolidou {.center}
 
@@ -336,7 +346,7 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 36 — Obregón e a eliminação da Divisão do Norte (1915)
+## Slide 37 — Obregón e a eliminação da Divisão do Norte (1915)
 
 ## Obregón e a eliminação da Divisão do Norte (1915) {.center}
 
@@ -345,7 +355,7 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 37 — A experiência zapatista
+## Slide 38 — A experiência zapatista
 
 ## A experiência zapatista {.center}
 
@@ -354,7 +364,7 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 38 — 1916: ataques contra o Sul
+## Slide 39 — 1916: ataques contra o Sul
 
 ## 1916: ataques contra o Sul {.center}
 
@@ -363,13 +373,13 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 39 — Constituição de 1917
+## Slide 40 — Constituição de 1917
 
 # Constituição de 1917 {.center}
 
 ---
 
-## Slide 40 — Constituição de 1917
+## Slide 41 — Constituição de 1917
 
 ## Constituição de 1917 {.center}
 
@@ -382,13 +392,13 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 41 — Os assassinatos
+## Slide 42 — Os assassinatos
 
 # Os assassinatos {.center}
 
 ---
 
-## Slide 42 — A violência estatal continua
+## Slide 43 — A violência estatal continua
 
 ## A violência estatal continua {.center}
 
@@ -401,13 +411,13 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 43 — Como entender essa Revolução?
+## Slide 44 — Como entender essa Revolução?
 
 # Como entender essa Revolução? {.center}
 
 ---
 
-## Slide 44 — Filha da Revolução
+## Slide 45 — Filha da Revolução
 
 ## Filha da Revolução {.center}
 
@@ -417,7 +427,7 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 45 — Questões para debate
+## Slide 46 — Questões para debate
 
 ## Questões para debate {.center}
 
@@ -428,7 +438,7 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 46 — Síntese
+## Slide 47 — Síntese
 
 ## Síntese {.center}
 
@@ -440,7 +450,7 @@ ponto_de_corte: "Conversão integral da apresentação legada; último slide: Bi
 
 ---
 
-## Slide 47 — Bibliografia da aula
+## Slide 48 — Bibliografia da aula
 
 ## Bibliografia da aula {.center}
 
